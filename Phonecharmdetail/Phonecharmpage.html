@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handmade Beaded Bracelet — Product</title>
+  <link rel="stylesheet" href="style.css">
+  
+
+</head>
+<body>
+ 
+<main class="product-page">
+<section class="product-images">
+  <img src="purple.jpg" alt="Handmade Phone Charm" class="main-image">
+
+  <div class="thumbnail-images">
+    <img src="purple.jpg" alt="Charm view 3">
+    <img src="black.jpg" alt="Charm view 1(variant A)" data-color="black" data-price="600">
+    <img src="pinkphonecharm.jpg" alt="Charm view 2">
+    <img src="blackphonecharm.jpg" alt="Charm view 5(variant B)" data-color="black" data-price="350">
+    <img src="phonespecialwhite.jpg" alt="Charm view 4">
+    <img src="phonewgitered.jpg" alt="Charm view 6">
+    <img src="pjonewhitegold3.jpg" alt="Charm view 7">
+    <img src="phonecharmbalck.jpg" alt="Charm view 8(variant C)" data-color="black" data-price="400">
+
+    
+  </div>
+</section>
+<section class="product-info">
+  <h1>Handmade Phone Charm</h1>
+
+  <p class="price">300 ETB</p>
+
+  <div class="rating">
+    ⭐⭐⭐⭐ <span>(4.8 | 45 reviews)</span>
+  </div>
+
+  <button class="order" onclick="orderNow('Phone Charm', 600)">Order Now</button>
+  <button class="favorite">♡ Add to Favorites</button>
+</section> 
+
+<section class="product-description">
+  <h2>Description</h2>
+  <p>Handmade phone charm made from glass beads and metal findings. Lightweight, durable, and available in multiple colors.</p>
+  <ul>
+    <li>Materials: glass beads, metal clasp</li>
+    <li>Length: ~8 cm</li>
+    <li>Care: wipe with a soft cloth</li>
+  </ul>
+</section>
+
+<section class="product-colors">
+  <h3>Color:</h3>
+
+  <div class="color-options">
+    <button type="button" class="color purple" aria-label="Purple"
+            data-color="purple"
+            data-price="600"
+            data-main="purple.jpg"
+            data-thumbs="purple.jpg"></button>
+
+    <button type="button" class="color pink" aria-label="Pink"
+            data-color="pink"
+            data-price="350"
+            data-main="pinkphonecharm.jpg"
+            data-thumbs="pinkphonecharm.jpg"></button>
+
+    <button type="button" class="color white" aria-label="White"
+            data-color="white"
+            data-price="400"
+            data-main="phonespecialwhite.jpg"
+            data-thumbs="phonespecialwhite.jpg,phonewgitered.jpg,pjonewhitegold3.jpg"></button>
+
+    <button type="button" class="color black" aria-label="Black"
+            data-color="black"
+            data-price="600"
+            data-main="black.jpg"
+            data-thumbs="black.jpg,blackphonecharm.jpg,phonecharmbalck.jpg"></button>
+
+  </div>
+</section>
+
+
+<section class="product-reviews">
+  <div class="reviews-header">
+    <h3>Customer Reviews</h3>
+    <a href="#" id="toggle-reviews" aria-expanded="false">View all reviews</a>
+  </div>
+
+  <article class="review">
+    <h4>Ana Bennet</h4>
+    <p>⭐⭐⭐⭐⭐</p>
+    <p>Beautiful and strong!</p>
+  </article>
+
+  <article class="review">
+    <h4>Luke Thomas</h4>
+    <p>⭐⭐⭐⭐</p>
+    <p>Lovely charm and fast delivery</p>
+  </article>
+
+  <article class="review extra-review">
+    <h4>Sara Kim</h4>
+    <p>⭐⭐⭐⭐⭐</p>
+    <p>Exceeded my expectations!</p>
+  </article>
+</section>
+</body>
+<script src="script.js" defer></script>
+</html>

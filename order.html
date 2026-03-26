@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order | Zemuni</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="order-body">
+
+  <div class="order-card">
+    <h2>Place Your Order</h2>
+    <p class="subtitle">Handmade with love by Zemuni</p>
+
+   <form class="order-form" onsubmit="submitOrder(event)">
+      <label>Product</label>
+      <input type="text" id="product" readonly>
+
+      <label>Price</label>
+      <input type="text" id="price" readonly>
+
+      <label>Your Name</label>
+      <input type="text" placeholder="Your full name" required>
+
+      <label>Phone Number</label>
+      <input type="tel" placeholder="09****" required>
+
+      <label>Delivery Address (Exact location)</label>
+<textarea placeholder="Street, house no, landmark…" required></textarea>
+      <label>Delivery Area</label>
+<select id="location" onchange="calculateTotal()" required>
+  <option value="">Select area</option>
+  <option value="addis">Addis Ababa</option>
+  <option value="suburb">Addis Suburbs</option>
+  <option value="outside">Outside Addis</option>
+</select>
+
+<label>Delivery Fee</label>
+<input type="text" id="delivery" readonly>
+
+<label>Total Price</label>
+<input type="text" id="total" readonly>
+
+      <button type="submit">Confirm Order</button>
+    </form>
+  </div>
+
+  <script>
+  const params = new URLSearchParams(window.location.search);
+  const productPrice = parseInt(params.get("price"));
+
+  document.getElementById("product").value = params.get("product");
+  document.getElementById("price").value = productPrice + " ETB";
+
+  function calculateTotal() {
+    const location = document.getElementById("location").value;
+    let deliveryFee = 0;
+
+    if (location === "addis") {
+      deliveryFee = 100;
+    } else if (location === "suburb") {
+      deliveryFee = 150;
+    } else if (location === "outside") {
+      deliveryFee = 250;
+    }
+
+    document.getElementById("delivery").value = deliveryFee + " ETB";
+    document.getElementById("total").value = (productPrice + deliveryFee) + " ETB";
+    
+  
+
+  }
+   function submitOrder(event) {
+    event.preventDefault();
+    window.location.href = "thankyou.html";
+  }
+</script>
+
+</body>
+
+</body>
+</html>
+</body>
+</html>
