@@ -1,0 +1,41 @@
+/* ===== LANDING PAGE ===== */
+
+.landing-page{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #faf7f5;
+    text-align: center;
+    padding: 20px;
+}
+
+.landing-page h1{
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.landing-page p{
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.landing-buttons{
+    display: flex;
+    gap: 20px;
+}
+
+.btn2{
+    padding: 14px 28px;
+    background: #f0dde1;
+    color: #333;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn2:hover{
+    background: #e7c7ce;
+}

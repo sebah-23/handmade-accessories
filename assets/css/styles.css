@@ -1,0 +1,95 @@
+/* ===== ORDER PAGE ===== */
+.order-body {
+  background: linear-gradient(135deg, #fde8ec, #fff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.order-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.order-card h2 {
+  text-align: center;
+  color: #c96b7d;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.order-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.order-form label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  margin-top: 10px;
+}
+
+.order-form input,
+.order-form textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.order-form input[readonly] {
+  background-color: #f9f9f9;
+}
+
+.order-form textarea {
+  resize: none;
+  height: 80px;
+}
+
+.order-form button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 15px;
+  background-color: #f6a7b5;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.order-form button:hover {
+  background-color: #e38b9c;
+}
+ select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+.back-btn {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 15px;
+  background-color: #f6a7b5;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.back-btn:hover {
+  background-color: #e38b9c;
+}
